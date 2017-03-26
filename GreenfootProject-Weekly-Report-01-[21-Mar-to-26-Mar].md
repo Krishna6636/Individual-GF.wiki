@@ -11,5 +11,5 @@ For this week, we try to analyze the game for understanding and find the bug of 
 ***
 ###  Mr.Krishna Dubey (59130500201)
  * Roughly design to add more feauture to the game.
- * Change a method falltime of apple and leafs to extend the area of falling in the normail and hard levels.
+ * Change a method falltime of apple and leafs to extend the area of falling in the normail and hard levels in coommit 0959e4a.
  * Roughly found the bugging of the game.
