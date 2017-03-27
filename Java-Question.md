@@ -18,6 +18,7 @@ public Student() {
 public Student() {
 	this.name = name;
 } 
+
 7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?
 - s1 will always create a new String object, but s2 is just a String literal.
 8. What is the difference between the “==” operator and the “equals” method?
