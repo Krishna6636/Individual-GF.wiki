@@ -12,6 +12,7 @@
 - Because non-static variables are associated with each objects of a class.
 6. What is a constructor? What does a “default constructor” look like?
 - A constructor is used to initialize the object.
+
 public Student() {
 } 
 public Student() {
@@ -28,6 +29,7 @@ public Student() {
 11. What are Java’s “enum” classes?
 - “enum” is a data type that is more proper to represent the set of data.
 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?
+
 public interface Java() {
 	//operations; 
 } 
