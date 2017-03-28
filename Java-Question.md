@@ -22,7 +22,7 @@ public Student() {
 7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?
 - s1 will always create a new String object, but s2 is just a String literal.
 8. What is the difference between the “==” operator and the “equals” method?
-- “==” is used to compare 2 objects that refer to the same place, but equals isn’t used to compare in same place. It just compares the contents of 2 objects.
+- “==” is used to compare 2 objects that refer to the same place, but "equals" isn’t used to compare in same place. It just compares the contents of 2 objects.
 9. What is the difference between the “String”, “StringBuilder”, and “StringBuffer” classes?
 - String can’t be changed if it was created, and StringBuilder and StringBuffer are similarly that can change the values of the objects. But StringBuilder isn’t safe.
 10. What is the difference between the “final” keyword and the “finally” keyword?
