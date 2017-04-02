@@ -5,8 +5,7 @@ For this week, we try to add more function to the game and followd up the rules 
 
 ###  Mr.Peerapat Triyathavornvong (59130500241)
  * Add mouseclicked sound to all button.
- * 
- * 
+ * Change all button picture except on gameover menu.
 
 ***
 ###  Mr.Krishna Dubey (59130500201)
