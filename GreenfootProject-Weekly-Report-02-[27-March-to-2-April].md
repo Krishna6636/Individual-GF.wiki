@@ -4,7 +4,7 @@ For this week, we try to add more function to the game and followd up the rules 
 ***
 
 ###  Mr.Peerapat Triyathavornvong (59130500241)
- * 
+ * Add mouseclicked sound to all button.
  * 
  * 
 
